@@ -7,8 +7,6 @@ const PORT = 5000;
 app.use(cors());
 app.use(express.json());
 
-// Наша локальна "база даних" прямо в коді!
-// Викладач побачить тут реальні дані замість jsonplaceholder
 const posts = [
     {
         id: 1,
